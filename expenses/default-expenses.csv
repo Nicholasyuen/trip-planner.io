@@ -1,0 +1,16 @@
+﻿#META,format,dragon-route-expenses,version,3
+#PEOPLE,id,name
+person-me,Nicholas
+person-a,Michael
+person-b,李勇堅
+#EXPENSES,id,title,amount,currency,payerId,date,participants,fromPresave,customSplit
+dd65ab86-541a-447b-9bcd-0e6b2ec65e14,日圓換錢,3895,HKD,person-me,2026-12-05,person-me:0:25|person-a:1:75,0,1
+89c1d1c9-63d6-4043-867f-9352e380ad60,電話卡,162,HKD,person-a,2026-12-05,person-me:1|person-a:0|person-b:1,0,0
+default-hotel-hotel-keihan,住宿｜京阪名古屋酒店,3128.36,HKD,person-me,2026-12-10,person-me:0|person-a:1|person-b:1,0,0
+default-hotel-hotel-green,住宿｜高山綠色酒店,958.31,HKD,person-me,2026-12-11,person-me:0|person-a:1|person-b:1,0,0
+default-hotel-hotel-kanko,住宿｜名古屋觀光酒店,1131.64,HKD,person-me,2026-12-12,person-me:0|person-a:1|person-b:1,0,0
+default-transport-bus-nagoya-shirakawa-20261211,交通｜名古屋 ⇒ 白川鄉･金澤,700.1,HKD,person-me,2026-12-11,person-me:0|person-a:1|person-b:1,0,0
+default-transport-bus-shirakawa-takayama-20261211,交通｜富山・高岡 ⇒ 白川鄉 ⇒ 高山,433,HKD,person-me,2026-12-11,person-me:0|person-a:1|person-b:1,0,0
+default-ticket-ticket-arte-museum-nagoya,門票｜ARTE MUSEUM NAGOYA 門票（3 人）,562.89,HKD,person-b,2026-12-13,person-me:1|person-a:1|person-b:0,0,0
+default-flight-roundtrip,香港快運航空 UO680 + UO681 往返機票（經濟艙）,6380.33,HKD,person-me,2026-12-10,person-me:0|person-a:1|person-b:1,0,0
+#WALLET,id,personId,amount,currency,date,note
